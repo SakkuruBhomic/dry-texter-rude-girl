@@ -1,44 +1,33 @@
-# The Dry Texter & The Rude Girl — Dual Portfolio
+# The Dry Texter & The Rude Girl
 
-A playful, responsive, animated dual portfolio built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
+A two-person portfolio told through **Mr. K** and **Ms. Attitude**. Their profiles, milestones and scripted Chat Lab exchanges show two different sides of the same story.
 
-## Quick Customization
+Built with React, Vite, Tailwind CSS and Framer Motion.
 
-All character names (`"Mr. K"` and `"Ms. Attitude"`), copy, stats, skills, achievements, Chat Lab scripts, timeline milestones, and contact modal messages live in one file:
+## Run locally
 
-- `src/data/portfolioConfig.js`
+From the repository root, with Node.js and npm installed, run
 
-Edit `CHARACTER_NAMES` at the top of `src/data/portfolioConfig.js` to rename either character across the entire site automatically.
-
-## Running Locally
-
-```bash
-cd dry-texter-rude-girl
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite (typically `http://localhost:5173`).
+Open the URL printed by Vite, usually [localhost:5173](http://localhost:5173).
 
-## Production Build
+## Make it your own
 
-```bash
-npm run build
-npm run preview
-```
+Start in [portfolioConfig.js](src/data/portfolioConfig.js). The content is grouped there so the same names appear across the site.
 
-## Deploying to Vercel
+| To change | Look for |
+| --- | --- |
+| Both character names | `CHARACTER_NAMES` |
+| Profile details | Skills, stats and achievements |
+| The story | Timeline milestones and Chat Lab scripts |
+| Contact prompts | Messages shown in the contact modal |
 
-### Option A: Vercel Dashboard (GitHub / GitLab / Bitbucket)
-1. Push the `dry-texter-rude-girl` folder (or make it the root of its own repository).
-2. In Vercel, click **Add New → Project** and import the repository.
-3. If the project lives inside a subfolder, set **Root Directory** to `dry-texter-rude-girl`.
-4. Confirm Framework Preset is **Vite**, Build Command is `npm run build`, and Output Directory is `dist` (`vercel.json` is already included).
-5. Click **Deploy**.
+After changing a character, check the profile, a conversation and the timeline together.
 
-### Option B: Vercel CLI
-```bash
-npm i -g vercel
-cd dry-texter-rude-girl
-vercel --prod
-```
+## Build and deploy
+
+Run `npm run build` and then `npm run preview` to inspect the production build. For Vercel, import this repository as a Vite project with `npm run build` as the build command and `dist` as the output directory. See [vercel.json](vercel.json) for the deployment configuration.
